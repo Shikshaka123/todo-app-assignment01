@@ -1,0 +1,91 @@
+/* GENERAL PAGE STYLE */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    position: sticky;     
+    top: 0;
+    background: rgb(245, 234, 134);
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    background: rgb(183, 242, 105);
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+/* FLEXBOX LAYOUT */
+.task-form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #1c1b1b;
+}
+
+button {
+    background: #2563eb;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* ERROR TEXT */
+.error {
+    color: red;
+    margin-top: 5px;
+}
+
+/* GRID LAYOUT */
+.task-grid {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 10px;
+}
+
+.task {
+    padding: 10px;
+    background: #f9fafb;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.task:hover {
+    background: #e95e22;
+}
+
+.task.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 400px) {
+    .task-form {
+        flex-direction: column;
+    }
+    button {
+        width: 100%;
+    }
+}

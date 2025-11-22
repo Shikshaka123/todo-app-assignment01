@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple To-Do App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="header">
+    <h1>My To-Do App</h1>
+</header>
+
+<div class="container">
+
+    <!-- Input Section -->
+    <form id="taskForm" class="task-form">
+        <input id="taskInput" type="text" placeholder="Enter a task..." />
+        <button type="submit">Add</button>
+    </form>
+
+    <p id="errorMsg" class="error"></p>
+
+    <!-- Task Grid -->
+    <div id="taskList" class="task-grid"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
